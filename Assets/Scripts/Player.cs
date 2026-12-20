@@ -7,6 +7,9 @@ public class Player : MonoBehaviour
 // Player Variables
     private Rigidbody2D rb;
     public InputSystem_Actions actions;
+
+    private SpriteRenderer spriteRenderer;
+
     public float moveSpeed = 5f;
     public float jumpForce = 5f;
     float moveInput = 0f;
@@ -60,6 +63,7 @@ public class Player : MonoBehaviour
     void Start()
     {
         rb = GetComponent<Rigidbody2D>();
+        spriteRenderer = GetComponent<SpriteRenderer>();
     }
 
     // Update is called once per frame
@@ -67,6 +71,14 @@ public class Player : MonoBehaviour
     {
         isGrounded = Physics2D.OverlapCircle(groundCheckTransform.position, groundCheck_radius, groundLayer);
         rb.linearVelocity = new Vector2(moveInput * moveSpeed, rb.linearVelocity.y);
+        if (moveInput < 0)
+        {
+            spriteRenderer.flipX = true;
+        }
+        else
+        {
+            spriteRenderer.flipX = false;
+        }
     }
 
     void OnDrawGizmosSelected()
