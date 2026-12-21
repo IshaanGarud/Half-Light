@@ -21,6 +21,8 @@ public class Player : MonoBehaviour
     public LayerMask groundLayer;
     private bool isGrounded;
 
+// Flame
+    public SpriteRenderer flame_sprite;
 
     void Awake()
     {
@@ -74,10 +76,12 @@ public class Player : MonoBehaviour
         if (moveInput < 0)
         {
             spriteRenderer.flipX = true;
+            flame_sprite.flipX = true;
         }
-        else
+        else if (moveInput > 0)
         {
             spriteRenderer.flipX = false;
+            flame_sprite.flipX = false;
         }
     }
 
