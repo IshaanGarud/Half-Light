@@ -1,5 +1,12 @@
 fileFormatVersion: 2
 guid: b71694d075fe4d84a9bcf18435d44d40
+AssetOrigin:
+  serializedVersion: 1
+  productId: 418542
+  packageName: Industrial Tileset - Free
+  packageVersion: 1.1.0
+  assetPath: Assets/Atomic Realm/Industrial Tileset/Segments/A_Factory/1_Industrial_Tileset_1_SegmentMap.png
+  uploadId: 1076782
 TextureImporter:
   internalIDToNameTable:
   - first:
@@ -56,7 +63,9 @@ TextureImporter:
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
   alphaIsTransparency: 0
+  spriteTessellationMethod: 0
   spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
   textureType: 2
   textureShape: 1
   singleChannelComponent: 0
@@ -109,6 +118,19 @@ TextureImporter:
     ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
     serializedVersion: 2
     sprites:
@@ -154,10 +176,3 @@ TextureImporter:
   userData: 
   assetBundleName: 
   assetBundleVariant: 
-AssetOrigin:
-  serializedVersion: 1
-  productId: 418542
-  packageName: Industrial Tileset - Free
-  packageVersion: 1.1.0
-  assetPath: Assets/Atomic Realm/Industrial Tileset/Segments/A_Factory/1_Industrial_Tileset_1_SegmentMap.png
-  uploadId: 1076782
